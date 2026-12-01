@@ -9,8 +9,8 @@ export const PROFILE = {
   phoneHref: 'tel:+923006989355',
   linkedin: 'https://www.linkedin.com/in/anus-gellani-737058294',
   github: 'https://github.com/anusgellani',
-  cvPath: './Muhammad-Anus-Gellani-CV.pdf',
-  cvFileName: 'Muhammad-Anus-Gellani-CV.pdf',
+  cvPath: './Muhammad_Anus_Gellani_CV.pdf',
+  cvFileName: 'Muhammad_Anus_Gellani_CV.pdf',
   portrait: './images/profile.jpg',
 };
 
