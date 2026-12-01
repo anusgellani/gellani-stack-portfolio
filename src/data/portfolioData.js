@@ -4,7 +4,7 @@ export const PROFILE = {
   name: 'Muhammad Anus Gellani',
   shortName: 'Anus Gellani',
   location: 'Jinnah Colony, Faisalabad, Pakistan',
-  email: 'anusgellani56@gmail.com',
+  email: 'anusgellani57@gmail.com',
   phone: '+92 300 6989355',
   phoneHref: 'tel:+923006989355',
   linkedin: 'https://www.linkedin.com/in/anus-gellani-737058294',
