@@ -1492,6 +1492,134 @@ html.light .values-banner {
   font-weight: 600;
 }
 
+/* Company launch spotlight */
+.company-spotlight {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(230px, 0.75fr);
+  align-items: center;
+  gap: 30px;
+  overflow: hidden;
+  padding: clamp(28px, 5vw, 58px);
+  border: 1px solid var(--accent-border);
+  border-radius: var(--radius-lg);
+  background:
+    radial-gradient(circle at 82% 40%, rgba(45, 212, 191, 0.2), transparent 30%),
+    linear-gradient(125deg, #0d1b2d 0%, #14243a 58%, #115b5c 100%);
+  box-shadow: var(--shadow-card);
+  color: #f7f9fb;
+}
+
+.company-spotlight-copy {
+  position: relative;
+  z-index: 1;
+}
+
+.company-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 20px;
+  padding: 8px 12px;
+  border: 1px solid rgba(45, 212, 191, 0.28);
+  border-radius: 999px;
+  background: rgba(45, 212, 191, 0.08);
+  color: #a7f3e8;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.company-status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #2dd4bf;
+  box-shadow: 0 0 12px rgba(45, 212, 191, 0.75);
+}
+
+.company-spotlight-title {
+  margin: 8px 0 14px;
+  font-family: var(--font-display);
+  font-size: clamp(2.4rem, 5vw, 4rem);
+  line-height: 1.08;
+  letter-spacing: -0.045em;
+}
+
+.company-spotlight-description {
+  max-width: 600px;
+  margin-bottom: 24px;
+  color: #cbd5e1;
+  font-size: 1.02rem;
+}
+
+.company-spotlight-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  background: var(--accent);
+  color: #061521;
+  font-size: 0.92rem;
+  font-weight: 800;
+}
+
+.company-spotlight-link.is-coming-soon {
+  border-color: rgba(203, 213, 225, 0.2);
+  background: rgba(255, 255, 255, 0.08);
+  color: #dbe7f3;
+  cursor: default;
+}
+
+.company-spotlight-art {
+  position: relative;
+  display: grid;
+  min-height: 245px;
+  place-items: center;
+}
+
+.company-spotlight-orbit {
+  position: absolute;
+  width: min(230px, 75vw);
+  aspect-ratio: 1;
+  border: 1px solid rgba(153, 246, 228, 0.25);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 22px rgba(45, 212, 191, 0.035),
+    0 0 0 48px rgba(45, 212, 191, 0.025);
+}
+
+.company-spotlight-mark {
+  position: relative;
+  display: grid;
+  width: 142px;
+  aspect-ratio: 1;
+  place-items: center;
+  border: 1px solid rgba(153, 246, 228, 0.45);
+  border-radius: 34px;
+  background: linear-gradient(145deg, rgba(45, 212, 191, 0.22), rgba(20, 36, 58, 0.86));
+  box-shadow: 0 22px 65px rgba(2, 8, 18, 0.34), inset 0 1px rgba(255, 255, 255, 0.12);
+  color: #99f6e4;
+  font-family: var(--font-display);
+  font-size: 3.2rem;
+  font-weight: 800;
+  letter-spacing: -0.08em;
+}
+
+.company-spotlight-caption {
+  position: absolute;
+  right: 0;
+  bottom: 8px;
+  padding: 9px 13px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 999px;
+  background: rgba(9, 19, 34, 0.7);
+  color: #dbe7f3;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
 /* FAQ Accordion */
 .faq-list {
   display: grid;
@@ -1546,5 +1674,20 @@ html.light .values-banner {
 
   .values-banner {
     padding: 26px;
+  }
+
+  .company-spotlight {
+    grid-template-columns: 1fr;
+  }
+
+  .company-spotlight-art {
+    min-height: 190px;
+  }
+
+  .company-spotlight-caption {
+    right: 50%;
+    bottom: 0;
+    transform: translateX(50%);
+    white-space: nowrap;
   }
 }

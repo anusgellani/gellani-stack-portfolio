@@ -120,6 +120,15 @@ export const UI_TEXT = {
         'To be a trusted full-stack technology partner for startups and growing businesses worldwide.',
       pillars: ['Quality Code', 'Clear Communication', 'On-Time Delivery', 'Scalable Architecture', 'User-First UI', 'Full Lifecycle Support'],
     },
+    companySpotlight: {
+      status: 'Company website in progress',
+      eyebrow: 'The next chapter',
+      description:
+        'We are building a company focused on reliable web, mobile, and software solutions. Our website is coming soon.',
+      visit: 'Visit our company',
+      comingSoon: 'Company website coming soon',
+      badge: 'Web · Mobile · Software',
+    },
     faq: {
       eyebrow: 'FAQ',
       title: 'Frequently Asked Questions',
@@ -280,6 +289,15 @@ export const UI_TEXT = {
         'Être un partenaire technologique Full-Stack de confiance pour les startups et entreprises.',
       pillars: ['Code de Qualité', 'Communication Claire', 'Livraison Ponctuelle', 'Architecture Évolutive', 'Design Centré Utilisateur', 'Support Complet'],
     },
+    companySpotlight: {
+      status: 'Site de l’entreprise en préparation',
+      eyebrow: 'Un nouveau chapitre',
+      description:
+        'Nous créons une entreprise dédiée aux solutions web, mobiles et logicielles fiables. Notre site arrive bientôt.',
+      visit: 'Visiter notre entreprise',
+      comingSoon: 'Site de l’entreprise bientôt disponible',
+      badge: 'Web · Mobile · Logiciel',
+    },
     faq: {
       eyebrow: 'FAQ',
       title: 'Questions Fréquentes',
@@ -434,6 +452,15 @@ export const UI_TEXT = {
         'تحويل متطلبات الأعمال إلى منتجات رقمية عملية وموثوقة وقابلة للصيانة من خلال التواصل الواضح، وإدارة المشاريع المنظمة، وهندسة البرمجيات المتقنة.',
       vision: 'أن أكون الشريك التقني الموثوق للشركات الناشئة والأعمال النامية حول العالم.',
       pillars: ['جودة الكود', 'تواصل واضح', 'التسليم بالموعد', 'بنية قابلة للتوسع', 'تجربة مستخدم متميزة', 'دعم كامل للمشروع'],
+    },
+    companySpotlight: {
+      status: 'موقع الشركة قيد التطوير',
+      eyebrow: 'فصل جديد',
+      description:
+        'نعمل على تأسيس شركة تقدم حلولاً موثوقة للويب والهواتف والبرمجيات. موقعنا الإلكتروني قريباً.',
+      visit: 'زيارة الشركة',
+      comingSoon: 'موقع الشركة قريباً',
+      badge: 'ويب · جوال · برمجيات',
     },
     faq: {
       eyebrow: 'الأسئلة الشائعة',

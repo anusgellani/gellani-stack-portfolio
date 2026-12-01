@@ -9,6 +9,7 @@ import Projects from './components/Projects';
 import ProjectModal from './components/ProjectModal';
 import Experience from './components/Experience';
 import ValuesBanner from './components/ValuesBanner';
+import CompanySpotlight from './components/CompanySpotlight';
 import Faq from './components/Faq';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
@@ -61,6 +62,7 @@ export default function App() {
         <Projects onSelectProject={setSelectedProject} t={t} />
         <Experience t={t} />
         <ValuesBanner t={t} />
+        <CompanySpotlight t={t} />
         <Faq t={t} />
         <Contact t={t} />
       </main>

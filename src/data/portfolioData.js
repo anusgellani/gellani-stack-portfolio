@@ -14,6 +14,11 @@ export const PROFILE = {
   portrait: './images/profile.jpg',
 };
 
+export const COMPANY = {
+  name: PROFILE.brandName,
+  website: '',
+};
+
 export const HIGHLIGHTS = [
   {
     label: 'Live Production Apps',
