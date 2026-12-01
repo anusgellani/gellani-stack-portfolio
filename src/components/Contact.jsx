@@ -73,7 +73,7 @@ export default function Contact({ t }) {
 
       const data = await response.json();
       if (!response.ok || data.success === 'false' || data.success === false) {
-        throw new Error(data.message || 'Submission failed');
+        throw new Error(data.message || `FormSubmit returned HTTP ${response.status}`);
       }
 
       setStatus({
@@ -81,10 +81,12 @@ export default function Contact({ t }) {
         text: `${t.contact.sentNotice} ${PROFILE.email}.`,
       });
       setFormState({ name: '', email: '', subject: '', message: '', _honey: '' });
-    } catch {
+    } catch (error) {
+      const detail = error instanceof Error ? error.message : String(error);
       setStatus({
         type: 'error',
         text: `${t.contact.errorNotice} ${PROFILE.email}.`,
+        detail,
       });
     } finally {
       setIsSubmitting(false);
@@ -270,6 +272,16 @@ export default function Contact({ t }) {
               {status.text && (
                 <div className="form-feedback">
                   <p>{status.text}</p>
+                  {status.detail && (
+                    <>
+                      <p style={{ marginTop: '6px', fontSize: '0.8rem', fontWeight: 400 }}>
+                        {status.detail}
+                      </p>
+                      <p style={{ marginTop: '6px', fontSize: '0.8rem', fontWeight: 400 }}>
+                        {t.contact.activationHint}
+                      </p>
+                    </>
+                  )}
                   {status.type === 'error' && (
                     <a
                       href={getMailtoHref()}
