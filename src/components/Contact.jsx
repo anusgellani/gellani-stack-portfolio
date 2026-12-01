@@ -11,9 +11,14 @@ import {
   Phone,
   Send,
 } from 'lucide-react';
+import emailjs from '@emailjs/browser';
 import { PROFILE } from '../data/portfolioData';
 
-const FORMSUBMIT_ENDPOINT = `https://formsubmit.co/ajax/${PROFILE.email}`;
+const EMAILJS_CONFIG = {
+  serviceId: import.meta.env.VITE_EMAILJS_SERVICE_ID,
+  templateId: import.meta.env.VITE_EMAILJS_TEMPLATE_ID,
+  publicKey: import.meta.env.VITE_EMAILJS_PUBLIC_KEY,
+};
 
 export default function Contact({ t }) {
   const [copiedField, setCopiedField] = useState('');
@@ -51,38 +56,40 @@ export default function Contact({ t }) {
     e.preventDefault();
     if (formState._honey) return;
 
+    if (!Object.values(EMAILJS_CONFIG).every(Boolean)) {
+      setStatus({ type: 'error', text: t.contact.emailConfigNotice });
+      return;
+    }
+
     setIsSubmitting(true);
     setStatus({ type: '', text: '' });
 
     try {
-      const response = await fetch(FORMSUBMIT_ENDPOINT, {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          Accept: 'application/json',
-        },
-        body: JSON.stringify({
-          name: formState.name,
-          email: formState.email,
-          _replyto: formState.email,
-          _subject: formState.subject || `New Portfolio Inquiry from ${formState.name}`,
-          _template: 'table',
+      await emailjs.send(
+        EMAILJS_CONFIG.serviceId,
+        EMAILJS_CONFIG.templateId,
+        {
+          from_name: formState.name,
+          from_email: formState.email,
+          reply_to: formState.email,
+          subject: formState.subject,
           message: formState.message,
-        }),
-      });
-
-      const data = await response.json();
-      if (!response.ok || data.success === 'false' || data.success === false) {
-        throw new Error(data.message || `FormSubmit returned HTTP ${response.status}`);
-      }
+        },
+        EMAILJS_CONFIG.publicKey
+      );
 
       setStatus({
         type: 'success',
-        text: `${t.contact.sentNotice} ${PROFILE.email}.`,
+        text: t.contact.sentNotice,
       });
       setFormState({ name: '', email: '', subject: '', message: '', _honey: '' });
     } catch (error) {
-      const detail = error instanceof Error ? error.message : String(error);
+      const detail =
+        error instanceof Error
+          ? error.message
+          : error && typeof error === 'object' && 'text' in error
+            ? String(error.text)
+            : String(error);
       setStatus({
         type: 'error',
         text: `${t.contact.errorNotice} ${PROFILE.email}.`,
@@ -278,7 +285,7 @@ export default function Contact({ t }) {
                         {status.detail}
                       </p>
                       <p style={{ marginTop: '6px', fontSize: '0.8rem', fontWeight: 400 }}>
-                        {t.contact.activationHint}
+                        {t.contact.emailProviderHint}
                       </p>
                     </>
                   )}
