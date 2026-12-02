@@ -24,7 +24,7 @@ export const UI_TEXT = {
       greeting: "Hi, I'm",
       role: 'Software Engineer • Full-Stack Web & App Developer • Project Management',
       subtitle:
-        'Software Engineer and Full-Stack Developer specializing in MERN web applications, WordPress CMS websites, cross-platform mobile apps (React Native & Flutter), scalable RESTful APIs, and end-to-end project management.',
+        'Software Engineer and Full-Stack Developer specializing in MERN web applications, WordPress (CMS System) websites, cross-platform mobile apps (React Native & Flutter), scalable RESTful APIs, and end-to-end project management.',
       viewProjects: 'View My Projects',
       downloadCv: 'Download CV',
       contactMe: 'Contact Me',

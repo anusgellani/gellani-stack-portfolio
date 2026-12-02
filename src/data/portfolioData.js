@@ -53,7 +53,7 @@ export const TECH_MARQUEE = [
   'Node.js',
   'Express.js',
   'Python',
-  'WordPress',
+  'WordPress (CMS System)',
   'React Native',
   'Flutter',
   'AWS',
@@ -155,7 +155,7 @@ export const SKILLS = [
   { name: 'Oracle', category: 'database', note: 'Enterprise Relational Databases', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg' },
   { name: 'Web Hosting & Domains', category: 'devops', note: 'DNS, SSL & Live Deployment', icon: null },
   { name: 'Git & GitHub', category: 'devops', note: 'Version Control & Collaboration', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg' },
-  { name: 'AWS', category: 'devops', note: 'Cloud Hosting & Scalable Infrastructure', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg' },
+  { name: 'AWS', category: 'devops', note: 'Cloud Hosting & Scalable Infrastructure', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg' },
 ];
 
 export const PROJECT_FILTERS = [

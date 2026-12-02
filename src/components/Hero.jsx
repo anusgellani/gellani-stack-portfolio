@@ -5,7 +5,6 @@ import {
   Github,
   Linkedin,
   Mail,
-  MapPin,
   Phone,
 } from 'lucide-react';
 import { HIGHLIGHTS, PROFILE, TECH_MARQUEE } from '../data/portfolioData';
@@ -95,16 +94,11 @@ export default function Hero({ t }) {
                       style={{
                         fontSize: '0.78rem',
                         color: '#b4c2d4',
-                        display: 'flex',
-                        alignItems: 'center',
-                        gap: '5px',
                       }}
                     >
-                      <MapPin size={13} />
                       {t.hero.locationShort}
                     </div>
                   </div>
-                  <span className="play-badge">MERN • RN • Flutter</span>
                 </div>
               </div>
 
