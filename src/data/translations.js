@@ -22,7 +22,7 @@ export const UI_TEXT = {
     hero: {
       availability: 'Available for Full-Stack Web & App Projects',
       greeting: "Hi, I'm",
-      role: 'Software Engineer • Full-Stack Web & App Developer • Project Management',
+      role: 'Software Engineer • Full-Stack Web & App Developer • Project Management • WordPress (CMS System)',
       subtitle:
         'Software Engineer and Full-Stack Developer specializing in MERN web applications, WordPress (CMS System) websites, cross-platform mobile apps (React Native & Flutter), scalable RESTful APIs, and end-to-end project management.',
       viewProjects: 'View My Projects',
@@ -192,7 +192,7 @@ export const UI_TEXT = {
     hero: {
       availability: 'Disponible pour Projets Web & Mobile Full-Stack',
       greeting: 'Bonjour, je suis',
-      role: 'Ingénieur Logiciel • Développeur Full-Stack Web & App • Gestion de Projet',
+      role: 'Ingénieur Logiciel • Développeur Full-Stack Web & App • Gestion de Projet • WordPress (CMS System)',
       subtitle:
         'Ingénieur logiciel et développeur Full-Stack spécialisé en applications web MERN, applications mobiles multiplateformes (React Native & Flutter), API REST évolutives et gestion de projet.',
       viewProjects: 'Voir Mes Projets',
@@ -362,7 +362,7 @@ export const UI_TEXT = {
     hero: {
       availability: 'متاح لمشاريع الويب والتطبيقات المتكاملة',
       greeting: 'مرحباً، أنا',
-      role: 'مهندس برمجيات • مطور ويب وتطبيقات متكامل • إدارة المشاريع',
+      role: 'مهندس برمجيات • مطور ويب وتطبيقات متكامل • إدارة المشاريع • WordPress (CMS System)',
       subtitle:
         'مهندس برمجيات ومطور Full-Stack متخصص في تطبيقات الويب (MERN)، وتطبيقات الجوال متعددة المنصات (React Native و Flutter)، وواجهات برمجة التطبيقات RESTful APIs، وإدارة المشاريع البرمجية.',
       viewProjects: 'استعراض المشاريع',
