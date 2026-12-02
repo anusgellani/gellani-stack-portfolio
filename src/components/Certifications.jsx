@@ -25,10 +25,12 @@ export default function Certifications({ t }) {
                   {certification.location && ` — ${certification.location}`}
                 </div>
                 <h3>{certification.title}</h3>
-                {certification.organization === 'NAVTTC' && (
+                {certification.duration && (
                   <div className="certification-meta">
                     <span>{certification.duration}</span>
-                    <span>{certification.startDate} – {certification.endDate}</span>
+                    {certification.startDate && certification.endDate && (
+                      <span>{certification.startDate} – {certification.endDate}</span>
+                    )}
                   </div>
                 )}
                 <div className="certification-status">
