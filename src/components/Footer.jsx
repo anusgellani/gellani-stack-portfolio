@@ -35,7 +35,13 @@ export default function Footer() {
           >
             <Github size={17} />
           </a>
-          <a href={`mailto:${PROFILE.email}`} className="icon-btn" aria-label="Email">
+          <a
+            href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(PROFILE.email)}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="icon-btn"
+            aria-label="Email via Gmail"
+          >
             <Mail size={17} />
           </a>
           <a href="#home" className="icon-btn" aria-label="Back to top">
