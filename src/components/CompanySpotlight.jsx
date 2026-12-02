@@ -13,6 +13,7 @@ export default function CompanySpotlight({ t }) {
             </span>
             <span className="section-eyebrow">{t.companySpotlight.eyebrow}</span>
             <h2 className="company-spotlight-title">{COMPANY.name}</h2>
+            <p className="company-founder-role">{COMPANY.role}</p>
             <p className="company-spotlight-description">
               {t.companySpotlight.description}
             </p>
@@ -36,7 +37,7 @@ export default function CompanySpotlight({ t }) {
 
           <div className="company-spotlight-art" aria-hidden="true">
             <div className="company-spotlight-orbit" />
-            <div className="company-spotlight-mark">GS</div>
+            <div className="company-spotlight-mark">NM</div>
             <span className="company-spotlight-caption">
               {t.companySpotlight.badge}
             </span>

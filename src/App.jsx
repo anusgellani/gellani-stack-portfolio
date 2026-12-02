@@ -13,6 +13,8 @@ import CompanySpotlight from './components/CompanySpotlight';
 import Faq from './components/Faq';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
+import AIAmbient from './components/AIAmbient';
+import Certifications from './components/Certifications';
 import { UI_TEXT } from './data/translations';
 
 export default function App() {
@@ -46,6 +48,7 @@ export default function App() {
   return (
     <div className="app-shell">
       <div className="bg-ambient" aria-hidden="true" />
+      <AIAmbient />
       <Navbar
         theme={theme}
         onToggleTheme={toggleTheme}
@@ -61,6 +64,7 @@ export default function App() {
         <Skills t={t} />
         <Projects onSelectProject={setSelectedProject} t={t} />
         <Experience t={t} />
+        <Certifications t={t} />
         <ValuesBanner t={t} />
         <CompanySpotlight t={t} />
         <Faq t={t} />

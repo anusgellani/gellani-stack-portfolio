@@ -116,6 +116,17 @@ button {
     radial-gradient(circle at 50% 88%, rgba(20, 36, 58, 0.35), transparent 45%);
 }
 
+.ai-ambient {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  opacity: 0.72;
+  filter: blur(0.15px);
+}
+
 html.light .bg-ambient {
   background-image:
     radial-gradient(circle at 15% 12%, rgba(22, 166, 161, 0.08), transparent 36%),
@@ -757,6 +768,21 @@ html[dir='rtl'] .floating-badge {
 .skill-card:hover {
   border-color: var(--accent-border);
   transform: translateY(-2px);
+}
+
+.skill-card-main {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  gap: 12px;
+}
+
+.skill-logo {
+  width: 34px;
+  height: 34px;
+  flex: 0 0 34px;
+  object-fit: contain;
+  filter: saturate(0.95);
 }
 
 .skill-name {
@@ -1492,6 +1518,87 @@ html.light .values-banner {
   font-weight: 600;
 }
 
+.certifications-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.certification-card {
+  display: flex;
+  gap: 16px;
+  min-height: 220px;
+  padding: 24px;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  background:
+    linear-gradient(145deg, var(--bg-card), var(--bg-elevated));
+  box-shadow: var(--shadow-card);
+}
+
+.certification-icon {
+  display: grid;
+  width: 48px;
+  height: 48px;
+  flex: 0 0 48px;
+  place-items: center;
+  border: 1px solid var(--accent-border);
+  border-radius: 14px;
+  background: var(--accent-soft);
+  color: var(--accent-bright);
+}
+
+.certification-content {
+  min-width: 0;
+}
+
+.certification-org {
+  margin-bottom: 8px;
+  color: var(--accent-bright);
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+
+.certification-card h3 {
+  margin-bottom: 14px;
+  font-family: var(--font-display);
+  font-size: 1.18rem;
+}
+
+.certification-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.certification-meta span,
+.certificate-available {
+  padding: 6px 9px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 999px;
+  background: var(--bg-card);
+  color: var(--text-secondary);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.certification-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-right: 8px;
+  color: #54d6b7;
+  font-size: 0.86rem;
+  font-weight: 800;
+}
+
+.certificate-available {
+  display: inline-flex;
+  margin-top: 12px;
+}
+
 /* Company launch spotlight */
 .company-spotlight {
   position: relative;
@@ -1550,6 +1657,19 @@ html.light .values-banner {
   margin-bottom: 24px;
   color: #cbd5e1;
   font-size: 1.02rem;
+}
+
+.company-founder-role {
+  display: inline-flex;
+  margin: -4px 0 14px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: rgba(45, 212, 191, 0.12);
+  color: #99f6e4;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
 }
 
 .company-spotlight-link {
@@ -1668,7 +1788,8 @@ html.light .values-banner {
 @media (max-width: 768px) {
   .process-grid,
   .values-grid,
-  .pillars-grid {
+  .pillars-grid,
+  .certifications-grid {
     grid-template-columns: 1fr;
   }
 

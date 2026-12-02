@@ -10,10 +10,10 @@ export default function Navbar({ theme, onToggleTheme, lang, onChangeLang, t }) 
     { label: t.nav.home, href: '#home' },
     { label: t.nav.about, href: '#about' },
     { label: t.nav.services, href: '#services' },
-    { label: t.nav.process, href: '#process' },
     { label: t.nav.skills, href: '#skills' },
     { label: t.nav.projects, href: '#projects' },
     { label: t.nav.experience, href: '#experience' },
+    { label: t.nav.certifications || 'Certifications', href: '#certifications' },
     { label: t.nav.contact, href: '#contact' },
   ];
 

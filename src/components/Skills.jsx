@@ -36,9 +36,14 @@ export default function Skills({ t }) {
         <div className="skills-grid">
           {filteredSkills.map((skill) => (
             <div key={skill.name} className="skill-card">
-              <div>
-                <div className="skill-name">{skill.name}</div>
-                <div className="skill-note">{skill.note}</div>
+              <div className="skill-card-main">
+                {skill.icon && (
+                  <img className="skill-logo" src={skill.icon} alt="" loading="lazy" />
+                )}
+                <div>
+                  <div className="skill-name">{skill.name}</div>
+                  <div className="skill-note">{skill.note}</div>
+                </div>
               </div>
               <span className="skill-badge">{skill.category}</span>
             </div>

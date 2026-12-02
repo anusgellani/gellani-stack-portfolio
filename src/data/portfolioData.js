@@ -15,7 +15,8 @@ export const PROFILE = {
 };
 
 export const COMPANY = {
-  name: PROFILE.brandName,
+  name: 'Novagrow Meta',
+  role: 'Founder',
   website: '',
 };
 
@@ -32,8 +33,8 @@ export const HIGHLIGHTS = [
   },
   {
     label: 'Current Role',
-    value: 'Metawhizz',
-    detail: 'Remote Full-Stack Developer (2025 – Present)',
+    value: 'Novagrow Meta',
+    detail: 'Founder — Building Digital Products',
   },
   {
     label: 'Industry Internship',
@@ -46,10 +47,18 @@ export const TECH_MARQUEE = [
   'Software Engineering',
   'Full-Stack Development',
   'React.js',
+  'HTML5',
+  'CSS3',
+  'Tailwind CSS',
   'Node.js',
   'Express.js',
+  'Python',
+  'WordPress',
   'React Native',
   'Flutter',
+  'AWS',
+  'Git & GitHub',
+  'OpenAI',
   'MongoDB',
   'PostgreSQL',
   'MySQL',
@@ -122,24 +131,30 @@ export const SKILL_CATEGORIES = [
 ];
 
 export const SKILLS = [
-  { name: 'Software Engineering', category: 'engineering', note: 'System Design, SDLC & Problem Solving' },
-  { name: 'Full-Stack Development', category: 'engineering', note: 'End-to-End Web & App Architecture' },
-  { name: 'Project Management', category: 'engineering', note: 'Planning, Milestones & Team Coordination' },
-  { name: 'React.js', category: 'frontend', note: 'Component Architecture & SPAs' },
-  { name: 'JavaScript (ES6+)', category: 'frontend', note: 'Modern Async & Frontend Logic' },
-  { name: 'HTML5 & CSS3', category: 'frontend', note: 'Semantic & Responsive UI Systems' },
-  { name: 'Node.js', category: 'backend', note: 'Scalable Server Runtime' },
-  { name: 'Express.js', category: 'backend', note: 'Middleware & API Routing' },
-  { name: 'RESTful APIs', category: 'backend', note: 'Design, Auth & Validation' },
-  { name: 'Third-Party APIs', category: 'backend', note: 'Payment & Service Integrations' },
-  { name: 'React Native', category: 'mobile', note: 'Cross-Platform Mobile Applications' },
-  { name: 'Flutter', category: 'mobile', note: 'Cross-Platform Android & iOS Apps' },
-  { name: 'MongoDB', category: 'database', note: 'NoSQL Schemas & Aggregation' },
-  { name: 'PostgreSQL', category: 'database', note: 'Relational Modelling & Queries' },
-  { name: 'MySQL', category: 'database', note: 'Structured SQL & CRUD' },
-  { name: 'Oracle', category: 'database', note: 'Enterprise Relational Databases' },
-  { name: 'Web Hosting & Domains', category: 'devops', note: 'DNS, SSL & Live Deployment' },
-  { name: 'Git & GitHub', category: 'devops', note: 'Version Control & Collaboration' },
+  { name: 'Software Engineering', category: 'engineering', note: 'System Design, SDLC & Problem Solving', icon: null },
+  { name: 'Full-Stack Development', category: 'engineering', note: 'End-to-End Web & App Architecture', icon: null },
+  { name: 'Project Management', category: 'engineering', note: 'Planning, Milestones & Team Coordination', icon: null },
+  { name: 'React.js', category: 'frontend', note: 'Component Architecture & SPAs', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg' },
+  { name: 'JavaScript (ES6+)', category: 'frontend', note: 'Modern Async & Frontend Logic', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg' },
+  { name: 'HTML5', category: 'frontend', note: 'Semantic Markup & Accessible Pages', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg' },
+  { name: 'CSS3', category: 'frontend', note: 'Responsive UI Systems & Animations', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg' },
+  { name: 'Tailwind CSS', category: 'frontend', note: 'Utility-First, Responsive Interfaces', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg' },
+  { name: 'WordPress', category: 'frontend', note: 'CMS Websites & Content Publishing', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/wordpress/wordpress-original.svg' },
+  { name: 'Node.js', category: 'backend', note: 'Scalable Server Runtime', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg' },
+  { name: 'Express.js', category: 'backend', note: 'Middleware & API Routing', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg' },
+  { name: 'Python', category: 'backend', note: 'Automation, APIs & Data Solutions', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg' },
+  { name: 'RESTful APIs', category: 'backend', note: 'Design, Auth & Validation', icon: null },
+  { name: 'Third-Party APIs', category: 'backend', note: 'Payment & Service Integrations', icon: null },
+  { name: 'OpenAI', category: 'backend', note: 'AI Features, APIs & Intelligent Assistants', icon: 'https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/openai.svg' },
+  { name: 'React Native', category: 'mobile', note: 'Cross-Platform Mobile Applications', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg' },
+  { name: 'Flutter', category: 'mobile', note: 'Cross-Platform Android & iOS Apps', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg' },
+  { name: 'MongoDB', category: 'database', note: 'NoSQL Schemas & Aggregation', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg' },
+  { name: 'PostgreSQL', category: 'database', note: 'Relational Modelling & Queries', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg' },
+  { name: 'MySQL', category: 'database', note: 'Structured SQL & CRUD', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg' },
+  { name: 'Oracle', category: 'database', note: 'Enterprise Relational Databases', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg' },
+  { name: 'Web Hosting & Domains', category: 'devops', note: 'DNS, SSL & Live Deployment', icon: null },
+  { name: 'Git & GitHub', category: 'devops', note: 'Version Control & Collaboration', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg' },
+  { name: 'AWS', category: 'devops', note: 'Cloud Hosting & Scalable Infrastructure', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg' },
 ];
 
 export const PROJECT_FILTERS = [
@@ -261,5 +276,27 @@ export const EXPERIENCE = [
       'Collaborated on project coordination, feature delivery, and technical problem-solving under real-world timelines.',
       'Strengthened core software engineering fundamentals, code quality standards, and team communication.',
     ],
+  },
+];
+
+export const CERTIFICATIONS = [
+  {
+    id: 'navttc-full-stack',
+    organization: 'NAVTTC',
+    organizationFull: 'National Vocational & Technical Training Commission',
+    title: 'Full Stack Website Developer',
+    duration: '3 Months',
+    startDate: 'April 2025',
+    endDate: 'June 2025',
+    status: 'Successfully Completed',
+    certificate: 'Official certificate available',
+  },
+  {
+    id: 'ewarrenet',
+    organization: 'EWARRENET',
+    organizationFull: 'EWARRENET',
+    location: 'Islamabad, Pakistan',
+    title: 'Professional Certification',
+    status: 'Successfully Obtained',
   },
 ];
