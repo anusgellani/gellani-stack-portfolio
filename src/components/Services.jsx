@@ -1,4 +1,4 @@
-import { Cpu, Database, Globe, Layers, Server, Smartphone } from 'lucide-react';
+import { Cpu, Database, Globe, Layers, Server, Smartphone, Sparkles } from 'lucide-react';
 import { SERVICES } from '../data/portfolioData';
 
 const ICONS = {
@@ -8,6 +8,7 @@ const ICONS = {
   Smartphone,
   Database,
   Globe,
+  Sparkles,
 };
 
 export default function Services({ t }) {

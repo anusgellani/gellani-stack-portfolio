@@ -793,6 +793,9 @@ html[dir='rtl'] .floating-badge {
   flex: 0 0 34px;
   object-fit: contain;
   filter: saturate(0.95);
+  padding: 5px;
+  border-radius: 6px;
+  background: #ffffff;
 }
 
 .skill-name {

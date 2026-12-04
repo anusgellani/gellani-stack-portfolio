@@ -20,24 +20,24 @@ export const UI_TEXT = {
       downloadCv: 'Download CV',
     },
     hero: {
-      availability: 'Available for Full-Stack Web & App Projects',
+      availability: 'Building AI-Powered Web, Mobile & Software Products',
       greeting: "Hi, I'm",
-      role: 'Software Engineer • Full-Stack Web & App Developer • Project Management • WordPress (CMS System)',
+      role: 'Full-Stack AI Engineer • Web & Mobile App Developer',
       subtitle:
-        'Software Engineer and Full-Stack Developer specializing in MERN web applications, WordPress (CMS System) websites, cross-platform mobile apps (React Native & Flutter), scalable RESTful APIs, and end-to-end project management.',
+        'I build scalable full-stack web and mobile apps, integrating AI features using LLMs & RAG. From system architecture to cloud deployment, I turn complex ideas into production-ready products.',
       viewProjects: 'View My Projects',
       downloadCv: 'Download CV',
       contactMe: 'Contact Me',
-      badge: 'Software Engineer',
+      badge: 'Full-Stack AI Engineer',
       locationShort: 'Faisalabad, Pakistan',
     },
     about: {
       eyebrow: 'About Me',
-      title: 'Software Engineering Precision Meets End-to-End Delivery',
-      subtitle: 'Building Reliable Web, Mobile & Software Solutions.',
+      title: 'Full-Stack Development Meets Intelligent AI Solutions',
+      subtitle: 'Building Reliable Web, Mobile & AI-Powered Applications.',
       paragraphs: [
-        'I am a Software Engineer and Full-Stack Developer with hands-on experience in designing, building, and deploying scalable web applications and cross-platform mobile apps. Across the frontend and backend, I build intuitive interfaces with React.js, React Native, and Flutter alongside reliable Node.js and Express.js RESTful APIs.',
-        'I manage relational and NoSQL databases including MongoDB, PostgreSQL, MySQL, and Oracle, and oversee complete domain registration, hosting setup, and live production deployment. Combined with strong Project Management discipline, I turn complex requirements into dependable digital products.',
+        'I am a Full-Stack & AI Engineer with hands-on experience in designing, building, and deploying scalable web applications, cross-platform mobile apps, and intelligent AI features. Across the frontend and backend, I build intuitive interfaces with React.js, Next.js, and React Native/Flutter alongside reliable Node.js and Express.js RESTful APIs.',
+        'I integrate cutting-edge AI solutions (LLMs, RAG, OpenAI) to add smart automation and personalized experiences to modern web apps. I manage relational and NoSQL databases (MongoDB, PostgreSQL, MySQL), oversee hosting setup, and handle live production deployment. Combined with strong Project Management discipline, I turn complex requirements into dependable, AI-driven digital products.',
       ],
       downloadOfficialCv: 'Download Official CV',
       linkedinProfile: 'LinkedIn Profile',
@@ -52,15 +52,15 @@ export const UI_TEXT = {
         languages: 'Languages',
       },
       values: {
-        role: 'Software Engineer & Full-Stack Developer',
+        role: 'Full-Stack AI Engineer',
         languages: 'English • French • Arabic • Urdu',
       },
     },
     services: {
       eyebrow: 'What I Do',
-      title: 'End-to-End Software Engineering Services',
+      title: 'End-to-End Software & AI Engineering Services',
       subtitle:
-        'Practical, maintainable web, mobile, and backend solutions backed by structured project management.',
+        'Practical, maintainable web, mobile, AI, and backend solutions backed by structured project management.',
     },
     process: {
       eyebrow: 'Workflow',
@@ -92,9 +92,9 @@ export const UI_TEXT = {
     },
     skills: {
       eyebrow: 'Tech Stack',
-      title: 'Skills, Engineering & Core Technologies',
+      title: 'AI, Full-Stack & Software Engineering Skills',
       subtitle:
-        'Software engineering, full-stack web development, mobile apps (React Native & Flutter), databases, and project management.',
+        'Explore my hands-on toolkit across AI & machine learning, frontend, backend APIs, mobile apps, databases, cloud deployment, and software engineering.',
     },
     projects: {
       eyebrow: 'Portfolio',
@@ -190,24 +190,24 @@ export const UI_TEXT = {
       downloadCv: 'Télécharger CV',
     },
     hero: {
-      availability: 'Disponible pour Projets Web & Mobile Full-Stack',
+      availability: 'Produits Web, Mobile & Logiciels avec IA',
       greeting: 'Bonjour, je suis',
-      role: 'Ingénieur Logiciel • Développeur Full-Stack Web & App • Gestion de Projet • WordPress (CMS System)',
+      role: 'Ingénieur Full-Stack IA • Développeur d’applications Web & Mobile',
       subtitle:
-        'Ingénieur logiciel et développeur Full-Stack spécialisé en applications web MERN, applications mobiles multiplateformes (React Native & Flutter), API REST évolutives et gestion de projet.',
+        'Je développe des applications web et mobiles full-stack évolutives, en intégrant des fonctionnalités IA avec les LLM et le RAG. De l’architecture système au déploiement cloud, je transforme des idées complexes en produits prêts pour la production.',
       viewProjects: 'Voir Mes Projets',
       downloadCv: 'Télécharger le CV',
       contactMe: 'Me Contacter',
-      badge: 'Ingénieur Logiciel',
+      badge: 'Ingénieur Full-Stack IA',
       locationShort: 'Faisalabad, Pakistan',
     },
     about: {
       eyebrow: 'À Propos',
-      title: 'Précision en Ingénierie Logicielle et Livraison Complète',
-      subtitle: 'Concevoir des solutions Web, Mobiles et Logicielles fiables.',
+      title: 'Le développement Full-Stack rencontre les solutions IA intelligentes',
+      subtitle: 'Créer des applications web, mobiles et IA fiables.',
       paragraphs: [
-        "Je suis Ingénieur Logiciel et Développeur Full-Stack avec une solide expérience dans la conception, le développement et le déploiement d'applications web évolutives et d'applications mobiles multiplateformes. Je crée des interfaces modernes avec React.js, React Native et Flutter, connectées à des API REST Node.js et Express.js.",
-        "Je gère les bases de données relationnelles et NoSQL (MongoDB, PostgreSQL, MySQL, Oracle) ainsi que l'enregistrement de domaines, l'hébergement web et la mise en production. Allié à une solide gestion de projet, je transforme vos besoins en produits numériques fiables.",
+        "Je suis ingénieur Full-Stack et IA, avec une expérience pratique dans la conception, le développement et le déploiement d'applications web évolutives, d'applications mobiles multiplateformes et de fonctionnalités d'IA intelligentes. Je crée des interfaces intuitives avec React.js, Next.js, React Native et Flutter, ainsi que des API REST fiables avec Node.js et Express.js.",
+        "J'intègre des solutions d'IA avancées (LLM, RAG, OpenAI) pour apporter automatisation intelligente et expériences personnalisées aux applications web modernes. Je gère les bases relationnelles et NoSQL (MongoDB, PostgreSQL, MySQL), l'hébergement et le déploiement en production. Grâce à une gestion de projet rigoureuse, je transforme des besoins complexes en produits numériques fiables et pilotés par l'IA.",
       ],
       downloadOfficialCv: 'Télécharger le CV Officiel',
       linkedinProfile: 'Profil LinkedIn',
@@ -222,15 +222,15 @@ export const UI_TEXT = {
         languages: 'Langues',
       },
       values: {
-        role: 'Ingénieur Logiciel & Développeur Full-Stack',
+        role: 'Ingénieur Full-Stack IA',
         languages: 'Anglais • Français • Arabe • Ourdou',
       },
     },
     services: {
       eyebrow: 'Mes Services',
-      title: 'Services Complets en Ingénierie Logicielle',
+      title: 'Services Complets en Ingénierie Logicielle & IA',
       subtitle:
-        'Des solutions web, mobiles et backend maintenables, appuyées par une gestion de projet structurée.',
+        'Des solutions web, mobiles, IA et backend maintenables, appuyées par une gestion de projet structurée.',
     },
     process: {
       eyebrow: 'Méthodologie',
@@ -262,9 +262,9 @@ export const UI_TEXT = {
     },
     skills: {
       eyebrow: 'Stack Technique',
-      title: 'Compétences, Ingénierie & Technologies',
+      title: 'Compétences en IA, Full-Stack & Ingénierie Logicielle',
       subtitle:
-        'Ingénierie logicielle, développement Full-Stack, applications mobiles (React Native & Flutter), bases de données et gestion de projet.',
+        'Découvrez mes outils en IA et machine learning, frontend, API backend, mobile, bases de données, cloud et ingénierie logicielle.',
     },
     projects: {
       eyebrow: 'Portfolio',
@@ -360,24 +360,24 @@ export const UI_TEXT = {
       downloadCv: 'تحميل السيرة الذاتية',
     },
     hero: {
-      availability: 'متاح لمشاريع الويب والتطبيقات المتكاملة',
+      availability: 'أبني منتجات ويب وجوال وبرمجيات مدعومة بالذكاء الاصطناعي',
       greeting: 'مرحباً، أنا',
-      role: 'مهندس برمجيات • مطور ويب وتطبيقات متكامل • إدارة المشاريع • WordPress (CMS System)',
+      role: 'مهندس Full-Stack للذكاء الاصطناعي • مطور تطبيقات الويب والجوال',
       subtitle:
-        'مهندس برمجيات ومطور Full-Stack متخصص في تطبيقات الويب (MERN)، وتطبيقات الجوال متعددة المنصات (React Native و Flutter)، وواجهات برمجة التطبيقات RESTful APIs، وإدارة المشاريع البرمجية.',
+        'أبني تطبيقات ويب وجوال متكاملة وقابلة للتوسع، مع دمج ميزات الذكاء الاصطناعي باستخدام LLM وRAG. من هندسة النظام إلى النشر السحابي، أحول الأفكار المعقدة إلى منتجات جاهزة للإنتاج.',
       viewProjects: 'استعراض المشاريع',
       downloadCv: 'تحميل السيرة الذاتية',
       contactMe: 'تواصل معي',
-      badge: 'مهندس برمجيات',
+      badge: 'مهندس Full-Stack للذكاء الاصطناعي',
       locationShort: 'فيصل آباد، باكستان',
     },
     about: {
       eyebrow: 'نبذة عني',
-      title: 'دقة هندسة البرمجيات مع تسليم متكامل للمشاريع',
-      subtitle: 'بناء حلول ويب وتطبيقات جوال وبرمجيات موثوقة.',
+      title: 'التطوير المتكامل يلتقي بحلول الذكاء الاصطناعي الذكية',
+      subtitle: 'بناء تطبيقات ويب وجوال موثوقة ومدعومة بالذكاء الاصطناعي.',
       paragraphs: [
-        'أنا مهندس برمجيات ومطور Full-Stack أمتلك خبرة عملية في تصميم وبناء ونشر تطبيقات الويب القابلة للتوسع وتطبيقات الجوال متعددة المنصات. أعمل على تطوير واجهات مستخدم متجاوبة باستخدام React.js وReact Native وFlutter، مع خدمات خلفية وواجهات برمجية قوية عبر Node.js وExpress.js.',
-        'أدير قواعد البيانات العلائقية وغير العلائقية مثل MongoDB وPostgreSQL وMySQL وOracle، كما أتولى تسجيل النطاقات وإعداد الاستضافة والنشر الفعلي. ومع مهاراتي في إدارة المشاريع، أحول متطلبات الأعمال إلى منتجات رقمية عملية ومستقرة.',
+        'أنا مهندس Full-Stack وذكاء اصطناعي، أمتلك خبرة عملية في تصميم وبناء ونشر تطبيقات ويب قابلة للتوسع وتطبيقات جوال متعددة المنصات وميزات ذكاء اصطناعي ذكية. أطور واجهات سهلة الاستخدام باستخدام React.js وNext.js وReact Native وFlutter، إلى جانب واجهات REST موثوقة باستخدام Node.js وExpress.js.',
+        'أدمج حلول الذكاء الاصطناعي المتقدمة (LLMs وRAG وOpenAI) لإضافة الأتمتة الذكية والتجارب الشخصية إلى تطبيقات الويب الحديثة. أدير قواعد البيانات العلائقية وغير العلائقية (MongoDB وPostgreSQL وMySQL)، وأشرف على الاستضافة والنشر الفعلي. وبفضل إدارة المشاريع المنظمة، أحول المتطلبات المعقدة إلى منتجات رقمية موثوقة ومدعومة بالذكاء الاصطناعي.',
       ],
       downloadOfficialCv: 'تحميل السيرة الذاتية الرسمية',
       linkedinProfile: 'حساب لينكدإن',
@@ -392,14 +392,14 @@ export const UI_TEXT = {
         languages: 'اللغات',
       },
       values: {
-        role: 'مهندس برمجيات ومطور Full-Stack',
+        role: 'مهندس Full-Stack للذكاء الاصطناعي',
         languages: 'الإنجليزية • الفرنسية • العربية • الأردية',
       },
     },
     services: {
       eyebrow: 'ماذا أقدم',
-      title: 'خدمات هندسة برمجيات متكاملة',
-      subtitle: 'حلول ويب وتطبيقات جوال وأنظمة خلفية موثوقة مدعومة بإدارة مشاريع احترافية.',
+      title: 'خدمات متكاملة لهندسة البرمجيات والذكاء الاصطناعي',
+      subtitle: 'حلول ويب وجوال وذكاء اصطناعي وأنظمة خلفية عملية وقابلة للصيانة، مدعومة بإدارة مشاريع منظمة.',
     },
     process: {
       eyebrow: 'آلية العمل',
@@ -430,9 +430,9 @@ export const UI_TEXT = {
     },
     skills: {
       eyebrow: 'التقنيات',
-      title: 'المهارات وهندسة البرمجيات والتقنيات',
+      title: 'مهارات الذكاء الاصطناعي والتطوير المتكامل وهندسة البرمجيات',
       subtitle:
-        'هندسة البرمجيات، التطوير المتكامل، تطبيقات الجوال (React Native و Flutter)، قواعد البيانات وإدارة المشاريع.',
+        'اكتشف أدواتي في الذكاء الاصطناعي وتعلم الآلة والواجهات وواجهات API وتطبيقات الجوال وقواعد البيانات والسحابة وهندسة البرمجيات.',
     },
     projects: {
       eyebrow: 'أعمالي',

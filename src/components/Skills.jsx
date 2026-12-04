@@ -8,6 +8,9 @@ export default function Skills({ t }) {
     activeCategory === 'all'
       ? SKILLS
       : SKILLS.filter((skill) => skill.category === activeCategory);
+  const categoryLabels = Object.fromEntries(
+    SKILL_CATEGORIES.map((category) => [category.id, category.label]),
+  );
 
   return (
     <section id="skills" className="section">
@@ -45,7 +48,7 @@ export default function Skills({ t }) {
                   <div className="skill-note">{skill.note}</div>
                 </div>
               </div>
-              <span className="skill-badge">{skill.category}</span>
+              <span className="skill-badge">{categoryLabels[skill.category]}</span>
             </div>
           ))}
         </div>
