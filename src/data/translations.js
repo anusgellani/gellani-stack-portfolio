@@ -1,4 +1,4 @@
-export const LANGUAGES = [
+﻿export const LANGUAGES = [
   { code: 'en', label: 'EN', name: 'English' },
   { code: 'fr', label: 'FR', name: 'Français' },
   { code: 'ar', label: 'AR', name: 'العربية' },
@@ -22,13 +22,13 @@ export const UI_TEXT = {
     hero: {
       availability: 'Building AI-Powered Web, Mobile & Software Products',
       greeting: "Hi, I'm",
-      role: 'Full-Stack AI Engineer • Web & Mobile App Developer',
+      role: 'Software Engineer • Web & Mobile App Developer',
       subtitle:
         'I build scalable full-stack web and mobile apps, integrating AI features using LLMs & RAG. From system architecture to cloud deployment, I turn complex ideas into production-ready products.',
       viewProjects: 'View My Projects',
       downloadCv: 'Download CV',
       contactMe: 'Contact Me',
-      badge: 'Full-Stack AI Engineer',
+      badge: 'Software Engineer',
       locationShort: 'Faisalabad, Pakistan',
     },
     about: {
@@ -36,7 +36,7 @@ export const UI_TEXT = {
       title: 'Full-Stack Development Meets Intelligent AI Solutions',
       subtitle: 'Building Reliable Web, Mobile & AI-Powered Applications.',
       paragraphs: [
-        'I am a Full-Stack & AI Engineer with hands-on experience in designing, building, and deploying scalable web applications, cross-platform mobile apps, and intelligent AI features. Across the frontend and backend, I build intuitive interfaces with React.js, Next.js, and React Native/Flutter alongside reliable Node.js and Express.js RESTful APIs.',
+        'I am a Software Engineer with hands-on experience in designing, building, and deploying scalable web applications, cross-platform mobile apps, and intelligent AI features. Across the frontend and backend, I build intuitive interfaces with React.js, Next.js, and React Native/Flutter alongside reliable Node.js and Express.js RESTful APIs.',
         'I integrate cutting-edge AI solutions (LLMs, RAG, OpenAI) to add smart automation and personalized experiences to modern web apps. I manage relational and NoSQL databases (MongoDB, PostgreSQL, MySQL), oversee hosting setup, and handle live production deployment. Combined with strong Project Management discipline, I turn complex requirements into dependable, AI-driven digital products.',
       ],
       downloadOfficialCv: 'Download Official CV',
@@ -52,7 +52,7 @@ export const UI_TEXT = {
         languages: 'Languages',
       },
       values: {
-        role: 'Full-Stack AI Engineer',
+        role: 'Software Engineer',
         languages: 'English • French • Arabic • Urdu',
       },
     },
@@ -192,13 +192,13 @@ export const UI_TEXT = {
     hero: {
       availability: 'Produits Web, Mobile & Logiciels avec IA',
       greeting: 'Bonjour, je suis',
-      role: 'Ingénieur Full-Stack IA • Développeur d’applications Web & Mobile',
+      role: 'Ingénieur Logiciels • Développeur d’applications Web & Mobile',
       subtitle:
         'Je développe des applications web et mobiles full-stack évolutives, en intégrant des fonctionnalités IA avec les LLM et le RAG. De l’architecture système au déploiement cloud, je transforme des idées complexes en produits prêts pour la production.',
       viewProjects: 'Voir Mes Projets',
       downloadCv: 'Télécharger le CV',
       contactMe: 'Me Contacter',
-      badge: 'Ingénieur Full-Stack IA',
+      badge: 'Ingénieur Logiciels',
       locationShort: 'Faisalabad, Pakistan',
     },
     about: {
@@ -222,7 +222,7 @@ export const UI_TEXT = {
         languages: 'Langues',
       },
       values: {
-        role: 'Ingénieur Full-Stack IA',
+        role: 'Ingénieur Logiciels',
         languages: 'Anglais • Français • Arabe • Ourdou',
       },
     },
@@ -362,13 +362,13 @@ export const UI_TEXT = {
     hero: {
       availability: 'أبني منتجات ويب وجوال وبرمجيات مدعومة بالذكاء الاصطناعي',
       greeting: 'مرحباً، أنا',
-      role: 'مهندس Full-Stack للذكاء الاصطناعي • مطور تطبيقات الويب والجوال',
+      role: 'مهندس برمجيات • مطور تطبيقات الويب والجوال',
       subtitle:
         'أبني تطبيقات ويب وجوال متكاملة وقابلة للتوسع، مع دمج ميزات الذكاء الاصطناعي باستخدام LLM وRAG. من هندسة النظام إلى النشر السحابي، أحول الأفكار المعقدة إلى منتجات جاهزة للإنتاج.',
       viewProjects: 'استعراض المشاريع',
       downloadCv: 'تحميل السيرة الذاتية',
       contactMe: 'تواصل معي',
-      badge: 'مهندس Full-Stack للذكاء الاصطناعي',
+      badge: 'مهندس برمجيات',
       locationShort: 'فيصل آباد، باكستان',
     },
     about: {
@@ -392,7 +392,7 @@ export const UI_TEXT = {
         languages: 'اللغات',
       },
       values: {
-        role: 'مهندس Full-Stack للذكاء الاصطناعي',
+        role: 'مهندس برمجيات',
         languages: 'الإنجليزية • الفرنسية • العربية • الأردية',
       },
     },
@@ -511,3 +511,4 @@ export const UI_TEXT = {
     },
   },
 };
+
