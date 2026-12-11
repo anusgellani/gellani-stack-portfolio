@@ -53,7 +53,7 @@ export default function Contact({ t }) {
     setStatus({ type: '', text: '' });
 
     try {
-      const response = await fetch('https://formspree.io/f/xyzwpnbq', {
+      const response = await fetch('https://formspree.io/f/maejenpe', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
