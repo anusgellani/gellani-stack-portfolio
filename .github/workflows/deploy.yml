@@ -29,10 +29,6 @@ jobs:
         run: npm ci
       - name: Build production bundle
         run: npm run build
-        env:
-          VITE_EMAILJS_SERVICE_ID: service_plnjs51
-          VITE_EMAILJS_TEMPLATE_ID: template_mnp6m5e
-          VITE_EMAILJS_PUBLIC_KEY: EOOI5wKIOk5zKMp3g
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

@@ -11,14 +11,7 @@ import {
   Phone,
   Send,
 } from 'lucide-react';
-import emailjs from '@emailjs/browser';
 import { PROFILE } from '../data/portfolioData';
-
-const EMAILJS_CONFIG = {
-  serviceId: import.meta.env.VITE_EMAILJS_SERVICE_ID,
-  templateId: import.meta.env.VITE_EMAILJS_TEMPLATE_ID,
-  publicKey: import.meta.env.VITE_EMAILJS_PUBLIC_KEY,
-};
 
 export default function Contact({ t }) {
   const [copiedField, setCopiedField] = useState('');
@@ -56,33 +49,36 @@ export default function Contact({ t }) {
     e.preventDefault();
     if (formState._honey) return;
 
-    if (!Object.values(EMAILJS_CONFIG).every(Boolean)) {
-      setStatus({ type: 'error', text: t.contact.emailConfigNotice });
-      return;
-    }
-
     setIsSubmitting(true);
     setStatus({ type: '', text: '' });
 
     try {
-      await emailjs.send(
-        EMAILJS_CONFIG.serviceId,
-        EMAILJS_CONFIG.templateId,
-        {
-          from_name: formState.name,
-          from_email: formState.email,
-          reply_to: formState.email,
+      const response = await fetch('https://formspree.io/f/xyzwpnbq', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+          name: formState.name,
+          email: formState.email,
           subject: formState.subject,
           message: formState.message,
-        },
-        EMAILJS_CONFIG.publicKey
-      );
-
-      setStatus({
-        type: 'success',
-        text: t.contact.sentNotice,
+        }),
       });
-      setFormState({ name: '', email: '', subject: '', message: '', _honey: '' });
+
+      if (response.ok) {
+        setStatus({
+          type: 'success',
+          text: t.contact.sentNotice,
+        });
+        setFormState({ name: '', email: '', subject: '', message: '', _honey: '' });
+      } else {
+        setStatus({
+          type: 'error',
+          text: `${t.contact.errorNotice} ${PROFILE.email}.`,
+          detail: 'Server response error',
+        });
+      }
     } catch (error) {
       const detail =
         error instanceof Error
