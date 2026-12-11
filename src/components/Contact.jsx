@@ -53,17 +53,16 @@ export default function Contact({ t }) {
     setStatus({ type: '', text: '' });
 
     try {
+      // Create FormData for Formspree (they prefer FormData over JSON)
+      const formData = new FormData();
+      formData.append('name', formState.name);
+      formData.append('email', formState.email);
+      formData.append('subject', formState.subject);
+      formData.append('message', formState.message);
+
       const response = await fetch('https://formspree.io/f/maejenpe', {
         method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify({
-          name: formState.name,
-          email: formState.email,
-          subject: formState.subject,
-          message: formState.message,
-        }),
+        body: formData,
       });
 
       if (response.ok) {
